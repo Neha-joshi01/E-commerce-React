@@ -1,0 +1,266 @@
+/* SubCategoryAdmin.css (UsersAdmin look) */
+:root{
+  --primary: #0b1f3a;
+  --accent: #00c2ff;
+  --border: rgba(11, 31, 58, 0.12);
+  --muted: rgba(11, 31, 58, 0.7);
+}
+
+.sca-card{ position: relative; }
+
+/* Header */
+.sca-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+}
+
+.sca-title{
+  margin:0;
+  font-size:22px;
+  color:var(--primary);
+  font-weight:900;
+}
+
+.sca-msg{
+  margin:8px 0 0;
+  color:var(--primary);
+  font-weight:700;
+}
+
+/* Buttons */
+.sca-btn{
+  padding:10px 14px;
+  border-radius:12px;
+  border:1px solid rgba(0, 194, 255, 0.35);
+  background: var(--accent);
+  color: var(--primary);
+  font-weight:900;
+  cursor:pointer;
+}
+
+.sca-btn:disabled{ opacity:.6; cursor:not-allowed; }
+
+.sca-outline{
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--primary);
+}
+
+/* Toolbar */
+.sca-toolbar{
+  padding:12px 14px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-wrap:nowrap;
+}
+
+.sca-toolbarMulti .sca-search{
+  flex:1;
+  min-width:240px;
+}
+
+.sca-select{
+  width: 220px;
+}
+
+.sca-newBtn{
+  flex:0 0 auto;
+  white-space:nowrap;
+}
+
+/* Inputs */
+.sca-input{
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid var(--border);
+  outline:none;
+  background:#fff;
+}
+
+.sca-input:focus{
+  border-color: rgba(0,194,255,.65);
+}
+
+/* Table */
+.sca-tableWrap{ width:100%; }
+
+.sca-loading{ padding:14px; opacity:.8; }
+
+.sca-table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+.sca-table thead th{
+  text-align:left;
+  padding:12px;
+  font-weight:900;
+  color:var(--primary);
+  border-bottom:1px solid rgba(11,31,58,0.08);
+}
+
+.sca-table tbody td{
+  padding:12px;
+  border-bottom:1px solid rgba(11,31,58,0.06);
+}
+
+.sca-row{ cursor:pointer; }
+.sca-row:hover{ background: rgba(0,194,255,0.06); }
+
+.sca-menuCol{
+  width:130px;
+  text-align:center;
+}
+
+.sca-dots{ font-size:18px; opacity:.7; }
+
+.sca-empty{
+  padding:14px;
+  text-align:center;
+  opacity:.75;
+}
+
+/* Pagination */
+.sca-pagination{
+  padding:12px;
+  display:flex;
+  justify-content:flex-end;
+  gap:12px;
+  align-items:center;
+}
+
+.sca-pageText{
+  color:var(--muted);
+  font-weight:800;
+}
+
+/* Popup menu */
+.sca-menuBox{
+  position: fixed;
+  width: 200px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.14);
+  padding: 8px;
+  z-index: 9998;
+}
+
+.sca-menuBtn{
+  width:100%;
+  padding:10px 12px;
+  border-radius:10px;
+  border:1px solid rgba(11,31,58,0.1);
+  background:#fff;
+  cursor:pointer;
+  text-align:left;
+  font-weight:900;
+  color:var(--primary);
+  margin-top:8px;
+}
+
+.sca-menuBtn:hover{ background: rgba(0,194,255,0.08); }
+
+.sca-menuBtn.sca-danger{
+  color:#ef4444;
+  border-color: rgba(239,68,68,0.25);
+}
+.sca-menuBtn.sca-danger:hover{
+  background: rgba(239,68,68,0.08);
+}
+
+/* Modal */
+.sca-modalOverlay{
+  position:fixed;
+  inset:0;
+  background: rgba(0,0,0,0.45);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:16px;
+  z-index:9999;
+}
+
+.sca-modalCard{
+  width: min(560px, 96vw);
+  background:#fff;
+  border-radius:16px;
+  padding:16px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.18);
+  border: 1px solid rgba(11,31,58,0.1);
+
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.sca-modalHeader{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:12px;
+
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 2;
+  padding-bottom: 10px;
+}
+
+.sca-modalTitle{
+  margin:0;
+  color: var(--primary);
+  font-weight:900;
+}
+
+.sca-closeBtn{
+  height:36px;
+  width:40px;
+  border-radius:10px;
+  border:1px solid rgba(11,31,58,0.25);
+  background:#f1f5f9;
+  cursor:pointer;
+  font-size:20px;
+  font-weight:900;
+  color:#0b1f3a;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.sca-closeBtn:hover{
+  background:#fee2e2;
+  color:#ef4444;
+  border-color:#ef4444;
+}
+
+.sca-label{
+  display:block;
+  margin-top:8px;
+  font-weight:800;
+  color: var(--primary);
+}
+
+.sca-actions{
+  display:flex;
+  gap:10px;
+  justify-content:flex-end;
+  margin-top:12px;
+
+  position: sticky;
+  bottom: 0;
+  background: #fff;
+  padding-top: 12px;
+  z-index: 2;
+}
+
+@media (max-width: 900px){
+  .sca-toolbar{ flex-wrap: wrap; }
+  .sca-toolbarMulti .sca-search{ min-width: 100%; }
+  .sca-select{ width: 100%; }
+  .sca-newBtn{ width: 100%; }
+}

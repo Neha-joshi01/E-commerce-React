@@ -1,0 +1,56 @@
+
+.navbar {
+  background-color: #0b1f3a;
+  padding: 14px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo {
+  height: 40px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.navbar-logo:hover {
+  transform: scale(1.05);
+}
+
+.navbar-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.navbar-btn {
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+
+.signup-btn {
+  background-color: transparent;
+  color: #00c2ff;
+  border: 2px solid #00c2ff;
+}
+
+.signup-btn:hover {
+  background-color: #00c2ff;
+  color: #0b1f3a;
+}
+
+
+.login-btn {
+  background-color: #00c2ff;
+  color: #0b1f3a;
+  border: none;
+}
+
+.login-btn:hover {
+  background-color: #009ed1;
+  color: white;
+}

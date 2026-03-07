@@ -1,0 +1,133 @@
+:root {
+  --primary: #0b1f3a;
+  --accent: #00c2ff;
+  --border: rgba(11, 31, 58, 0.12);
+  --muted: rgba(11, 31, 58, 0.7);
+}
+
+.pd-page {
+  min-height: 100vh;
+  background: #f3f4f6;
+  padding: 28px 36px 40px;
+  box-sizing: border-box;
+}
+
+.pd-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.pd-back {
+  border: none;
+  background: transparent;
+  color: var(--primary);
+  font-size: 18px;
+  font-weight: 800;
+  cursor: pointer;
+  padding: 0;
+}
+
+.pd-title {
+  margin: 0 0 28px;
+  color: var(--primary);
+  font-size: 52px;
+  font-weight: 900;
+  line-height: 1.05;
+}
+
+.pd-msg {
+  margin-bottom: 16px;
+  color: #b42318;
+  font-weight: 700;
+}
+
+.pd-layout {
+  display: flex;
+  gap: 30px;
+  align-items: stretch;
+}
+
+.pd-details-box {
+  flex: 1;
+  min-height: 430px;
+  background: #fff;
+  border: 4px solid #111;
+  padding: 28px 32px;
+  box-sizing: border-box;
+}
+
+.pd-image-box {
+  width: 340px;
+  min-height: 430px;
+  background: #fff;
+  border: 4px solid #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.pd-field {
+  margin-bottom: 28px;
+}
+
+.pd-label {
+  font-size: 18px;
+  font-weight: 900;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.pd-value {
+  font-size: 26px;
+  color: #1f2937;
+  line-height: 1.35;
+  word-break: break-word;
+}
+
+.pd-image {
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  display: block;
+}
+
+.pd-image-placeholder {
+  font-size: 24px;
+  font-weight: 800;
+  color: #666;
+}
+
+.pd-box {
+  min-height: 180px;
+  background: #fff;
+  border: 4px solid #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+@media (max-width: 992px) {
+  .pd-layout {
+    flex-direction: column;
+  }
+
+  .pd-image-box {
+    width: 100%;
+    min-height: 300px;
+  }
+
+  .pd-title {
+    font-size: 38px;
+  }
+
+  .pd-value {
+    font-size: 22px;
+  }
+}

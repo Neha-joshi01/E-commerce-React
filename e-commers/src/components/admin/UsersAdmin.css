@@ -1,0 +1,513 @@
+/* UsersAdmin.css */
+:root {
+  --primary: #0b1f3a;
+  --accent: #00c2ff;
+  --border: rgba(11, 31, 58, 0.12);
+  --muted: rgba(11, 31, 58, 0.7);
+}
+
+.ua-card {
+  position: relative;
+}
+
+/* Header */
+.ua-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.ua-title {
+  margin: 0;
+  font-size: 22px;
+  color: var(--primary);
+  font-weight: 900;
+}
+
+.ua-subtitle {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.ua-msg {
+  margin: 8px 0 0;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* Buttons */
+.ua-btn {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 194, 255, 0.35);
+  background: var(--accent);
+  color: var(--primary);
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.ua-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ua-outline {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--primary);
+}
+
+/* Toolbar */
+.ua-toolbar {
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: nowrap;
+}
+
+.ua-toolbarMulti .ua-search {
+  flex: 1;
+  min-width: 260px;
+}
+
+.ua-select {
+  width: 160px;
+}
+
+.ua-newBtn {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+/* Inputs */
+.ua-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  outline: none;
+}
+
+.ua-input:focus {
+  border-color: rgba(0, 194, 255, 0.65);
+}
+
+/* Table */
+.ua-tableWrap {
+  width: 100%;
+}
+
+.ua-loading {
+  padding: 14px;
+  opacity: 0.8;
+}
+
+.ua-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ua-table thead th {
+  text-align: left;
+  padding: 12px;
+  font-weight: 900;
+  color: var(--primary);
+  border-bottom: 1px solid rgba(11, 31, 58, 0.08);
+}
+
+.ua-table tbody td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(11, 31, 58, 0.06);
+}
+
+.ua-row {
+  cursor: pointer;
+}
+
+.ua-row:hover {
+  background: rgba(0, 194, 255, 0.06);
+}
+
+.ua-menuCol {
+  width: 130px;
+  text-align: center;
+}
+
+.ua-dots {
+  font-size: 18px;
+  opacity: 0.7;
+}
+
+.ua-empty {
+  padding: 14px;
+  text-align: center;
+  opacity: 0.75;
+}
+
+/* Pagination */
+.ua-pagination {
+  padding: 12px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  align-items: center;
+}
+
+.ua-pageText {
+  color: var(--muted);
+  font-weight: 800;
+}
+
+/* Popup menu */
+.ua-menuBox {
+  position: fixed;
+  width: 200px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+  padding: 8px;
+  z-index: 9998;
+}
+
+.ua-menuTitle {
+  padding: 6px 10px;
+  font-weight: 900;
+  opacity: 0.85;
+  color: var(--primary);
+}
+
+.ua-menuBtn {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(11, 31, 58, 0.1);
+  background: #fff;
+  cursor: pointer;
+  text-align: left;
+  font-weight: 900;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.ua-menuBtn:hover {
+  background: rgba(0, 194, 255, 0.08);
+}
+
+.ua-menuBtn.ua-danger {
+  color: #ef4444;
+  border-color: rgba(239, 68, 68, 0.25);
+}
+
+.ua-menuBtn.ua-danger:hover {
+  background: rgba(239, 68, 68, 0.08);
+}
+
+/* Modal */
+.ua-modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 9999;
+}
+
+/* .ua-modalCard {
+  width: min(560px, 96vw);
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(11, 31, 58, 0.1);
+} */
+ .ua-modalCard {
+  width: min(560px, 96vw);
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(11, 31, 58, 0.1);
+
+  /* ✅ ADD THIS (very important) */
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+/* .ua-modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+} */
+ .ua-modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+
+  /* ✅ keep header visible */
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 2;
+  padding-bottom: 10px;
+}
+
+.ua-modalTitle {
+  margin: 0;
+  color: var(--primary);
+  font-weight: 900;
+}
+
+/* .ua-closeBtn {
+  height: 36px;
+  width: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+} */
+ .ua-closeBtn {
+  height: 36px;
+  width: 40px;
+  border-radius: 10px;
+  border: 1px solid rgba(11, 31, 58, 0.25);
+  background: #f1f5f9; /* light background */
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 900;
+  color: #0b1f3a; /* dark text */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ua-closeBtn:hover {
+  background: #fee2e2;
+  color: #ef4444;
+  border-color: #ef4444;
+}
+
+.ua-row2 {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.ua-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 10px;
+
+  /* ✅ keep buttons visible */
+  position: sticky;
+  bottom: 0;
+  background: #fff;
+  padding-top: 12px;
+  z-index: 2;
+}
+
+.ua-muted {
+  opacity: 0.75;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* ✅ Sorting header */
+.ua-thSort {
+  cursor: pointer;
+  user-select: none;
+}
+
+.ua-thInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.ua-sortIcon {
+  font-size: 14px;
+  opacity: 0.55;
+  transition: 0.15s ease;
+}
+
+.ua-sortIcon.active {
+  opacity: 1;
+  color: var(--accent);
+  font-weight: 900;
+}
+
+.ua-thSort:hover .ua-sortIcon {
+  opacity: 1;
+}
+
+/* ✅ Action header with refresh icon */
+.ua-actionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ua-refreshIcon {
+  font-size: 18px;
+  cursor: pointer;
+  color: var(--primary);
+  opacity: 0.7;
+  transition: all 0.2s ease;
+}
+
+.ua-refreshIcon:hover {
+  opacity: 1;
+  color: var(--accent);
+  transform: rotate(180deg);
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .ua-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .ua-toolbarMulti .ua-search {
+    min-width: 100%;
+  }
+
+  .ua-select {
+    width: 100%;
+  }
+
+  .ua-newBtn {
+    width: 100%;
+  }
+}
+/* ✅ Permissions section */
+.ua-permBox {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(11, 31, 58, 0.12);
+  background: rgba(0, 194, 255, 0.04);
+}
+
+.ua-permHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  color: var(--primary);
+}
+
+.ua-permReset {
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.ua-permGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 14px;
+}
+
+.ua-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  color: var(--primary);
+  user-select: none;
+}
+
+.ua-check input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+}
+
+.ua-permNote {
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: 0.8;
+  color: var(--primary);
+}
+
+@media (max-width: 560px) {
+  .ua-permGrid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Search input */
+.ua-search {
+  height: 36px;        /* reduce height */
+  padding: 6px 10px;   /* reduce padding */
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+/* Dropdown select boxes */
+.ua-select {
+  height: 36px;        /* reduce height */
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+/* Toolbar alignment */
+.ua-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+/*  Download CSV Icon Button */
+.ua-iconBtn {
+  height: 36px;
+  width: 40px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 194, 255, 0.35);
+  background: #ffffff;
+  color: #0b1f3a;
+  cursor: pointer;
+
+  font-size: 20px;
+  font-weight: 900;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: all 0.2s ease;
+}
+
+/* hover effect */
+.ua-iconBtn:hover {
+  background: rgba(0, 194, 255, 0.1);
+  border-color: #00c2ff;
+  color: #00c2ff;
+  transform: translateY(-1px);
+}
+
+/* click effect */
+.ua-iconBtn:active {
+  transform: scale(0.95);
+}
+
+/* disabled */
+.ua-iconBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

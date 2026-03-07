@@ -1,0 +1,245 @@
+/* CategoryAdmin.css (UsersAdmin look) */
+:root{
+  --primary: #0b1f3a;
+  --accent: #00c2ff;
+  --border: rgba(11, 31, 58, 0.12);
+  --muted: rgba(11, 31, 58, 0.7);
+}
+
+.ca-card{ position: relative; }
+
+/* Header */
+.ca-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+}
+
+.ca-title{
+  margin:0;
+  font-size:22px;
+  color:var(--primary);
+  font-weight:900;
+}
+
+.ca-msg{
+  margin:8px 0 0;
+  color:var(--primary);
+  font-weight:700;
+}
+
+/* Buttons */
+.ca-btn{
+  padding:10px 14px;
+  border-radius:12px;
+  border:1px solid rgba(0, 194, 255, 0.35);
+  background: var(--accent);
+  color: var(--primary);
+  font-weight:900;
+  cursor:pointer;
+}
+
+.ca-btn:disabled{ opacity:.6; cursor:not-allowed; }
+
+.ca-outline{
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--primary);
+}
+
+/* Toolbar */
+.ca-toolbar{
+  padding:12px 14px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-wrap:nowrap;
+}
+
+.ca-toolbarMulti .ca-search{
+  flex:1;
+  min-width:260px;
+}
+
+.ca-newBtn{
+  flex:0 0 auto;
+  white-space:nowrap;
+}
+
+/* Inputs */
+.ca-input{
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid var(--border);
+  outline:none;
+}
+
+.ca-input:focus{
+  border-color: rgba(0,194,255,.65);
+}
+
+/* Table */
+.ca-tableWrap{ width:100%; }
+
+.ca-loading{ padding:14px; opacity:.8; }
+
+.ca-table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+.ca-table thead th{
+  text-align:left;
+  padding:12px;
+  font-weight:900;
+  color:var(--primary);
+  border-bottom:1px solid rgba(11,31,58,0.08);
+}
+
+.ca-table tbody td{
+  padding:12px;
+  border-bottom:1px solid rgba(11,31,58,0.06);
+}
+
+.ca-row{ cursor:pointer; }
+.ca-row:hover{ background: rgba(0,194,255,0.06); }
+
+.ca-menuCol{
+  width:130px;
+  text-align:center;
+}
+
+.ca-dots{ font-size:18px; opacity:.7; }
+
+.ca-empty{
+  padding:14px;
+  text-align:center;
+  opacity:.75;
+}
+
+/* Pagination */
+.ca-pagination{
+  padding:12px;
+  display:flex;
+  justify-content:flex-end;
+  gap:12px;
+  align-items:center;
+}
+
+.ca-pageText{
+  color:var(--muted);
+  font-weight:800;
+}
+
+/* Popup menu */
+.ca-menuBox{
+  position: fixed;
+  width: 200px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.14);
+  padding: 8px;
+  z-index: 9998;
+}
+
+.ca-menuBtn{
+  width:100%;
+  padding:10px 12px;
+  border-radius:10px;
+  border:1px solid rgba(11,31,58,0.1);
+  background:#fff;
+  cursor:pointer;
+  text-align:left;
+  font-weight:900;
+  color:var(--primary);
+  margin-top:8px;
+}
+
+.ca-menuBtn:hover{ background: rgba(0,194,255,0.08); }
+
+.ca-menuBtn.ca-danger{
+  color:#ef4444;
+  border-color: rgba(239,68,68,0.25);
+}
+.ca-menuBtn.ca-danger:hover{
+  background: rgba(239,68,68,0.08);
+}
+
+/* Modal */
+.ca-modalOverlay{
+  position:fixed;
+  inset:0;
+  background: rgba(0,0,0,0.45);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:16px;
+  z-index:9999;
+}
+
+.ca-modalCard{
+  width: min(560px, 96vw);
+  background:#fff;
+  border-radius:16px;
+  padding:16px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.18);
+  border: 1px solid rgba(11,31,58,0.1);
+}
+
+.ca-modalHeader{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:12px;
+}
+
+.ca-modalTitle{
+  margin:0;
+  color: var(--primary);
+  font-weight:900;
+}
+
+.ca-closeBtn{
+  height:36px;
+  width:40px;
+  border-radius:10px;
+  border:1px solid rgba(11,31,58,0.25);
+  background:#f1f5f9;
+  cursor:pointer;
+  font-size:20px;
+  font-weight:900;
+  color:#0b1f3a;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.ca-closeBtn:hover{
+  background:#fee2e2;
+  color:#ef4444;
+  border-color:#ef4444;
+}
+
+.ca-label{
+  display:block;
+  margin-top:8px;
+  font-weight:800;
+  color: var(--primary);
+}
+
+.ca-actions{
+  display:flex;
+  gap:10px;
+  justify-content:flex-end;
+  margin-top:12px;
+}
+
+@media (max-width: 900px){
+  .ca-toolbar{ flex-wrap: wrap; }
+  .ca-toolbarMulti .ca-search{ min-width: 100%; }
+  .ca-newBtn{ width: 100%; }
+}

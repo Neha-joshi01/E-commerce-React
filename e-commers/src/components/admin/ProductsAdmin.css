@@ -1,0 +1,272 @@
+:root {
+  --primary: #0b1f3a;
+  --accent: #00c2ff;
+  --border: rgba(11, 31, 58, 0.12);
+  --muted: rgba(11, 31, 58, 0.7);
+}
+
+.pa-card {
+  position: relative;
+}
+
+.pa-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.pa-title {
+  margin: 0;
+  font-size: 22px;
+  color: var(--primary);
+  font-weight: 900;
+}
+
+.pa-msg {
+  margin: 8px 0 0;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.pa-muted {
+  opacity: 0.75;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.pa-btn {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 194, 255, 0.35);
+  background: var(--accent);
+  color: var(--primary);
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.pa-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.pa-toolbar {
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: nowrap;
+}
+
+.pa-toolbarMulti .pa-search {
+  flex: 1;
+  min-width: 260px;
+}
+
+.pa-select {
+  width: 180px;
+}
+
+.pa-newBtn {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.pa-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  outline: none;
+}
+
+.pa-input:focus {
+  border-color: rgba(0, 194, 255, 0.65);
+}
+
+.pa-search {
+  height: 36px;
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+.pa-select {
+  height: 36px;
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+.pa-iconBtn {
+  height: 36px;
+  width: 40px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 194, 255, 0.35);
+  background: #ffffff;
+  color: #0b1f3a;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.pa-iconBtn:hover {
+  background: rgba(0, 194, 255, 0.1);
+  border-color: #00c2ff;
+  color: #00c2ff;
+  transform: translateY(-1px);
+}
+
+.pa-tableWrap {
+  width: 100%;
+}
+
+.pa-loading {
+  padding: 14px;
+  opacity: 0.8;
+}
+
+.pa-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pa-table thead th {
+  text-align: left;
+  padding: 12px;
+  font-weight: 900;
+  color: var(--primary);
+  border-bottom: 1px solid rgba(11, 31, 58, 0.08);
+}
+
+.pa-table tbody td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(11, 31, 58, 0.06);
+}
+
+.pa-row {
+  cursor: pointer;
+}
+
+.pa-row:hover {
+  background: rgba(0, 194, 255, 0.06);
+}
+
+.pa-menuCol {
+  width: 130px;
+  text-align: center;
+}
+
+.pa-dots {
+  font-size: 18px;
+  opacity: 0.7;
+}
+
+.pa-empty {
+  padding: 14px;
+  text-align: center;
+  opacity: 0.75;
+}
+
+.pa-pagination {
+  padding: 12px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  align-items: center;
+}
+
+.pa-pageText {
+  color: var(--muted);
+  font-weight: 800;
+}
+
+.pa-menuBox {
+  position: fixed;
+  width: 200px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+  padding: 8px;
+  z-index: 9998;
+}
+
+.pa-menuBtn {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(11, 31, 58, 0.1);
+  background: #fff;
+  cursor: pointer;
+  text-align: left;
+  font-weight: 900;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.pa-menuBtn:hover {
+  background: rgba(0, 194, 255, 0.08);
+}
+
+.pa-menuBtn.pa-danger {
+  color: #ef4444;
+  border-color: rgba(239, 68, 68, 0.25);
+}
+
+.pa-menuBtn.pa-danger:hover {
+  background: rgba(239, 68, 68, 0.08);
+}
+
+.pa-thSort {
+  cursor: pointer;
+  user-select: none;
+}
+
+.pa-thInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.pa-sortIcon {
+  font-size: 14px;
+  opacity: 0.55;
+  transition: 0.15s ease;
+}
+
+.pa-sortIcon.active {
+  opacity: 1;
+  color: var(--accent);
+  font-weight: 900;
+}
+
+.pa-thSort:hover .pa-sortIcon {
+  opacity: 1;
+}
+
+@media (max-width: 900px) {
+  .pa-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .pa-toolbarMulti .pa-search {
+    min-width: 100%;
+  }
+
+  .pa-select {
+    width: 100%;
+  }
+
+  .pa-newBtn {
+    width: 100%;
+  }
+}
